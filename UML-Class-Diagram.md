@@ -1,6 +1,6 @@
 This is the UML Class diagram that represents the data model for Taskcraft.
 
-![UML Class Diagram]()
+![UML Class Diagram](docs/uml-class-diagram.png)
 
 Last Updated: 2/22/2024
 
