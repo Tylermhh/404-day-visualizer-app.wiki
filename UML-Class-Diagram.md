@@ -1,6 +1,7 @@
 This is the UML Class diagram that represents the data model for Taskcraft.
 
 ![unnamed](https://github.com/Tylermhh/404-day-visualizer-app/assets/47995302/737394f7-5508-41ea-9462-ea6bd5bb813f)
+Last Updated: 2/22/2024
 
 * Users are identified using an ID. They hold information regarding the User's username and password. Each user has their own list of categories. 
 
